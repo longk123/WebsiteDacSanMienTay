@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="img/logo.jpg">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <title>Đặc Sản Miền Tây</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div id="header">
+            <a href="trangchu.html" id="logo"><img src="img/logo1.png"  width="200px"></a>
+        
+            <div id="lotus-travel">Lotus Travel</div>
+        </div> 
+    </header>
+    <nav id="stickynav">
+        <a href="trangchu.html">Trang chủ</a>
+        <a href="monan.html">Món ăn</a>
+        <a href="banh.html">Bánh</a>
+        <a href="kho.html">Khô</a>
+        <a href="ruou.html">Rượu</a>
+        <div class="search-container">
+          <form >
+            <input id="search_input" type="text" placeholder="Nhập từ khóa..." name="search">
+            <button id="search_icon" type="submit"><i class="fa fa-search"></i></button>
+          </form>
+        
+    </nav>
+
+   
+
+    </div>
+    <main>
+        <div class="slideshow-container">
+
+            <div class="mySlides fade">
+          
+              <img src="slideshow/img1.jpg" style="width:100%">
+        
+            </div>
+            
+            <div class="mySlides fade">
+            
+              <img src="slideshow/img2.jpg" style="width:100%">
+         
+            </div>
+            
+            <div class="mySlides fade">
+              <img src="slideshow/img3.jpg" style="width:100%">
+            </div>
+            <div class="mySlides fade">
+                <img src="slideshow/img4.jpg" style="width:100%">
+              </div>
+              <div class="mySlides fade">
+                <img src="slideshow/img5.jpg" style="width:100%">
+              </div>
+              <div class="mySlides fade">
+                <img src="slideshow/img6.jpg" style="width:100%">
+              </div>
+              <div class="mySlides fade">
+                <img src="slideshow/img7.jpg" style="width:100%">
+              </div>
+              <div class="mySlides fade">
+                <img src="slideshow/img8.jpg" style="width:100%">
+              </div>
+            
+            <a class="prev" onclick="plusSlides(-1)">❮</a>
+            <a class="next" onclick="plusSlides(1)">❯</a>
+            
+            </div>
+            <br>
+            
+            <div style="text-align:center">
+              <span class="dot" onclick="currentSlide(1)"></span> 
+              <span class="dot" onclick="currentSlide(2)"></span> 
+              <span class="dot" onclick="currentSlide(3)"></span> 
+              <span class="dot" onclick="currentSlide(4)"></span> 
+              <span class="dot" onclick="currentSlide(5)"></span> 
+              <span class="dot" onclick="currentSlide(6)"></span> 
+              <span class="dot" onclick="currentSlide(7)"></span> 
+              <span class="dot" onclick="currentSlide(8)"></span> 
+            </div>
+        
+        </div>
+
+        <h1>Đặc sản Miền Tây</h1>
+        <div id="intro">
+            Đặc sản miền Tây không chỉ là những món ăn dân dã với nguyên liệu thiên nhiên thuần túy mà còn là những thức quà được chế biến theo công thức đặc trưng.
+             Bên cạnh thiên nhiên tuyệt đẹp, những miệt vườn đầy quả, các món ăn đặc sản thơm ngon cũng là điều tạo nên sự hào hứng cho du khách khi du lịch miền Tây Nam Bộ.
+        </div>
+        <div id="food-home">
+            <a href="monan.html"><img class="img-food-home1" src="banner/monan.png"></a>
+            <a href="banh.html"><img class="img-food-home2" src="banner/banh.png"></a><br>
+            <a href="kho.html"><img class="img-food-home3" src="banner/kho.png"></a>
+            <a href="ruou.html"><img class="img-food-home4" src="banner/ruou.png"></a>
+        </div>
+        <h2>Hãy để lại ý kiến đóng góp của bạn cho chúng tôi</h2>
+       <div id="containForm">
+        <form id="commentForm">
+          <label for="comment"><br><b>Bình luận:</b></label><br>
+          <textarea id="comment" placeholder="  Tối thiểu 10 ký tự" name="comment" rows="4" cols="50"></textarea><br>
+          <label for="name"><b>Tên:</b></label><br>
+          <input type="text" minlength="5" id="nameinput" placeholder=" Tên phải có ít nhất 5 ký tự" name="name"><br>
+          <button  id="submitcmt" type="submit">Bình luận</button>
+          <br>
+        </form>
+        <div id="comments"></div>
+       </div>
+
+       <script  >
+       window.onscroll = function() {myFunction()};
+        var header = document.getElementById("stickynav");
+        var sticky = header.offsetTop;
+        
+        function myFunction() {
+          if (window.scrollY > sticky) {
+            header.classList.add("sticky");
+          } else {
+            header.classList.remove("sticky");
+          }
+        }
+        
+        </script>
+       <script src="Js/EventPrevention.js"></script>
+        <script src="Js/cmt.js"></script>
+        <script  src="Js/Slideshow.js"></script>  
+        <script  src="Js/searchbar.js"></script>
+        <script src="Js/Scrolling_backtotop.js"></script>
+    </main>
+    <footer>
+        <div class="contact">
+            Thông tin liên quan tại:
+            <a href="#"><i class="fab fa-facebook-square"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-pinterest"></i></a> 
+            <a onclick="topFunction()"  title="Về Đầu Trang"><img src="img/ve-dau-trang.jpg" id="back-to-top"></a>
+        </div>  
+    </footer>
+</body>
+</html>
